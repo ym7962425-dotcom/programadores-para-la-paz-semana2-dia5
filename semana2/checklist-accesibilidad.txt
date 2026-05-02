@@ -1,23 +1,24 @@
 Checklist de accesibilidad – Formulario Participa
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante:Yasmin_Adriana_Martinez_Amaya 
+Fecha:29/04/2026
+Nombre de la rama:Yasmin_Adriana_Martinez_Amaya
 
 1. ¿El formulario tiene un título claro?
-Respuesta:
+Respuesta:si claro por que lo entendemos
 
 2. ¿El formulario explica para qué se usará la información?
-Respuesta:
+Respuesta:si para desarrollo comunitario
 
 3. ¿Cada campo tiene un label o etiqueta visible?
-Respuesta:
+Respuesta:si para mejor visibilidad
 
 4. ¿El lenguaje usado es sencillo y comprensible?
-Respuesta:
+Respuesta:si para mejor explicacion
 
 5. ¿El formulario evita pedir datos innecesarios?
-Respuesta:
+Respuesta: no por que lo nesesitamos para saber de quien es o que
+contiene
 
 6. ¿El campo principal permite escribir una propuesta o mensaje de forma clara?
 Respuesta:

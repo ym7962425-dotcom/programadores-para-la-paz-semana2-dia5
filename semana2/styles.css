@@ -2,16 +2,16 @@ body {
     font-family: Arial, sans-serif;
     margin: 20px;
     line-height: 1.5;
-    background-color: #f5f5f5;
+    background-color: #ab0c8b;
   }
   
   main {
     max-width: 700px;
-    margin: 0 auto;
+    margin: 23 auto;
   }
   
   .contenedor {
-    background-color: white;
+    background-color: rgb(213, 23, 162);
     padding: 24px;
     border-radius: 8px;
   }
@@ -26,7 +26,7 @@ body {
   }
   
   form {
-    margin-top: 20px;
+    margin-top: 23px;
   }
   
   .campo {
@@ -51,7 +51,7 @@ body {
   }
   
   button {
-    padding: 10px 16px;
+    padding: 16px 23px;
     font-size: 16px;
     cursor: pointer;
   }
